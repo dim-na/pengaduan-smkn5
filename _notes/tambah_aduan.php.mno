@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_aduan" value="name:id_pengaduan;datatype:int,name:tgl_pengaduan;datatype:date,name:nik;datatype:string,name:isi_laporan;datatype:blob,name:foto;datatype:string,name:status;datatype:string" />
+	<infoitem key="UD_userlogin" value="name:nik;datatype:string,name:nama;datatype:string,name:username;datatype:string,name:password;datatype:string,name:telp;datatype:string" />
+</info>

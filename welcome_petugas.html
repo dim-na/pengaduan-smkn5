@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Selamat Datang - Petugas</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ivory: "#F9F7F3",
+            navy: "#1E3A5F",
+            gold: "#C9A646",
+            slate: "#4B5563",
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => AOS.init({ duration: 800, once: true }));
+  </script>
+</head>
+
+<body class="bg-ivory flex items-center justify-center h-screen text-slate font-sans">
+  <div class="text-center space-y-4" data-aos="fade-up">
+    <div class="flex justify-center mb-4">
+      <!-- Icon -->
+      <svg xmlns="http://www.w3.org/2000/svg" class="w-20 h-20 text-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" 
+          d="M12 4.5v15m7.5-7.5h-15" />
+      </svg>
+    </div>
+    <h2 class="text-3xl font-bold text-navy">Selamat Datang di Dashboard Petugas</h2>
+    <p class="text-slate-600 max-w-md mx-auto">
+      Kelola data masyarakat dan tindak lanjuti aduan yang masuk dengan cepat, tepat, dan profesional.
+    </p>
+    <div class="mt-6">
+      <span class="inline-block bg-gold text-white font-semibold px-5 py-2 rounded-lg shadow hover:bg-gold/90 transition">
+        Layanan Aduan SMKN 5 Kendal
+      </span>
+    </div>
+  </div>
+</body>
+</html>
